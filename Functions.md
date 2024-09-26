@@ -145,7 +145,7 @@
 
 `Return Value` - The value of the field.
 
-# LullabySprite:fromTag(tag)
+# LullabySprite:fromTag(tag) - This function has been removed for the time being. This message will disappear when it is fixed.
 
 - This function gets another `LullabySprite` from the specified tag.
 
