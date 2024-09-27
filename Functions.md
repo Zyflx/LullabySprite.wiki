@@ -24,6 +24,13 @@
 ## Arguments
 - `pos` - The position you want the sprite to be inserted at.
 
+# LullabySprite:remove(destroy)
+
+- This function removes the sprite from the game.
+
+# Arguments
+- `destroy` - Whether to destroy the sprite instead of just removing it.
+
 # LullabySprite:getIndex()
 
 - This function gets the position index of the sprite.
