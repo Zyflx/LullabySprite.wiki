@@ -28,7 +28,7 @@
 
 - This function removes the sprite from the game.
 
-# Arguments
+## Arguments
 - `destroy` - Whether to destroy the sprite instead of just removing it.
 
 # LullabySprite:getIndex()
